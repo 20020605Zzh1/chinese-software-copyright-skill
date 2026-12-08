@@ -7,7 +7,7 @@
 将下面整段复制给 Codex 或其他支持 Agent Skills 的 AI：
 
 ```text
-请自主下载并安装软著材料技能，仓库：https://github.com/20020605Zzh1/chinese-software-copyright-skill 。先阅读仓库 README.md 和 SKILL.md。使用 git clone 下载完整仓库；如果没有 Git，则下载 https://github.com/20020605Zzh1/chinese-software-copyright-skill/archive/refs/heads/main.zip 并解压。对 Codex，安装到用户目录 ~/.agents/skills/chinese-software-copyright，确保该目录直接包含 SKILL.md、agents/、references/ 和 examples/，不要多套一层仓库目录；其他 AI 使用其支持的技能目录。若目标目录已存在，先检查并保留已有内容，不覆盖本地修改。检查 SKILL.md 的 name 为 chinese-software-copyright、配套文件齐全，以及匹配该技能的配置是否将其禁用；如被禁用则报告原因，不擅自覆盖配置。安装后报告实际路径和检查结果，并提示在需要时重启客户端。此任务仅安装技能，不修改业务项目或生成登记材料。
+请自主下载并安装软著材料技能，仓库：https://github.com/20020605Zzh1/chinese-software-copyright-skill 。先阅读仓库 README.md 和 SKILL.md。使用 git clone 下载完整仓库；如果没有 Git 或克隆失败，则下载 https://github.com/20020605Zzh1/chinese-software-copyright-skill/archive/refs/heads/main.zip 并解压。对 Codex，安装到用户目录 ~/.agents/skills/chinese-software-copyright，确保该目录直接包含 SKILL.md、agents/、references/ 和 examples/，不要多套一层仓库目录；其他 AI 使用其支持的技能目录。若目标目录已存在，先检查并保留已有内容，不覆盖本地修改。检查 SKILL.md 的 name 为 chinese-software-copyright、配套文件齐全，以及匹配该技能的配置是否将其禁用；如被禁用则报告原因，不擅自覆盖配置。安装后报告实际路径和检查结果，并提示在需要时重启客户端。此任务仅安装技能，不修改业务项目或生成登记材料。
 ```
 
 Codex 也可使用自带安装器：
